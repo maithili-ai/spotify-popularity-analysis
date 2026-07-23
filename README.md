@@ -24,6 +24,6 @@ Analysis of 114,000 Spotify tracks to find what makes a song popular.
 ## Dataset
 **Source:** [Spotify Tracks Dataset](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset) from Kaggle
 
-Contains 114,000+ Spotify tracks with 21 audio features including energy, danceability, tempo, acousticness, popularity and more.
+Contains 114,000 Spotify tracks with 21 audio features including energy, danceability, tempo, acousticness, popularity and more.
 
 > Note: Dataset not included in this repo. Download from the link above and rename to `dataset.csv`
