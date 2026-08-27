@@ -19,7 +19,7 @@ Analysis of 114,000 Spotify tracks to find what makes a song popular.
 - Explicit tracks had slightly higher average popularity than non-explicit tracks in this dataset.
 
 ## Tools Used
-- Python, Pandas, NumPy, Matplotlib
+- Python,Pandas,NumPy,Matplotlib,Seaborn,Jupyter Notebook,Git & GitHub
 
 ## Dataset
 **Source:** [Spotify Tracks Dataset](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset) from Kaggle
